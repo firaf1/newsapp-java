@@ -1,0 +1,6 @@
+{
+  "name": "TechPulse",
+  "description": "A modern native Android tech news and tips app built with Java and Room database.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

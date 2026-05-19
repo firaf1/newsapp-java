@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">TechPulse</string>
+    <string name="nav_feed">Insights</string>
+    <string name="nav_saved">Saved</string>
+</resources>
